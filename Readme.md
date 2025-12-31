@@ -52,12 +52,6 @@ This will create:
 - Tables
 - Stored procedures required for the project
 
-### Optional (Command Line Method)
-If you are using MySQL command line, you can run:
-
-```sql
-source path_to_Database.sql;
-
 ---
 
 Author,
